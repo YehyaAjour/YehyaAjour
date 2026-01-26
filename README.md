@@ -78,7 +78,7 @@ I build scalable, maintainable solutions using **Clean Architecture**, **BLoC/Cu
 
 <td width="33%" valign="top" align="center">
 <a href="https://www.orangedepo.com">
-<img src="assets/projects/orangedepowebsite/shot-1.jpg" alt="OrangeDepo Website" width="100%" />
+<img src="assets/projects/orangedepowebsite/cover.jpg" alt="OrangeDepo Website" width="100%" />
 </a>
 <h3>OrangeDepo Website</h3>
 <p>Responsive Web Experience</p>

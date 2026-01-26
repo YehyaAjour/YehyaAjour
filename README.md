@@ -60,112 +60,100 @@ I build scalable, maintainable solutions using **Clean Architecture**, **BLoC/Cu
 
 ---
 
+
 ## 🎯 Project Showcase (from my CV)
 
 <table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://apps.apple.com/il/app/nafahat-%C3%99%C2%86%C3%99%C2%81%C3%98%C2%AD%C3%98%C2%A7%C3%98%C2%AA/id1669749442">
-        <img src="assets/projects/nafahat/cover.jpg" alt="Nafahat" />
-      </a>
-      <h3 align="center">Nafahat</h3>
-      <p align="center">Perfume Store • iOS + Android</p>
-      <p align="center">
-        <a href="https://apps.apple.com/il/app/nafahat-%C3%99%C2%86%C3%99%C2%81%C3%98%C2%AD%C3%98%C2%A7%C3%98%C2%AA/id1669749442">
-          <img src="https://img.shields.io/badge/App%20Store-Download-black?style=flat&logo=apple&logoColor=white" />
-        </a>
-        <a href="https://play.google.com/store/apps/details?id=com.async.perfume_store_mobile_app">
-          <img src="https://img.shields.io/badge/Google%20Play-Get%20it-black?style=flat&logo=googleplay&logoColor=white" />
-        </a>
-      </p>
-    </td>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://play.google.com/store/apps/details?id=com.async.inwiDepoAndroid&hl=ar">
+<img src="assets/projects/orangedepoapp/shot-1.jpg" alt="OrangeDepo App" width="100%" />
+</a>
+<h3>OrangeDepo App</h3>
+<p>Voucher / Withdrawals • Android</p>
+<a href="https://play.google.com/store/apps/details?id=com.async.inwiDepoAndroid&hl=ar">
+<img src="https://img.shields.io/badge/Google%20Play-Open-black?style=flat&logo=googleplay&logoColor=white" />
+</a>
+</td>
 
-    <td width="33%" valign="top">
-      <a href="https://play.google.com/store/apps/details?id=com.async.inwiDepoAndroid&hl=ar">
-        <img src="assets/projects/orangedepoapp/cover.jpg" alt="OrangeDepo App" />
-      </a>
-      <h3 align="center">OrangeDepo App</h3>
-      <p align="center">Voucher / Withdrawals • Android</p>
-      <p align="center">
-        <a href="https://play.google.com/store/apps/details?id=com.async.inwiDepoAndroid&hl=ar">
-          <img src="https://img.shields.io/badge/Google%20Play-Open-black?style=flat&logo=googleplay&logoColor=white" />
-        </a>
-      </p>
-    </td>
+<td width="33%" valign="top" align="center">
+<a href="https://www.orangedepo.com">
+<img src="assets/projects/orangedepowebsite/shot-1.jpg" alt="OrangeDepo Website" width="100%" />
+</a>
+<h3>OrangeDepo Website</h3>
+<p>Responsive Web Experience</p>
+<a href="https://www.orangedepo.com">
+<img src="https://img.shields.io/badge/Website-Visit-black?style=flat&logo=google-chrome&logoColor=white" />
+</a>
+</td>
 
-    <td width="33%" valign="top">
-      <a href="https://www.orangedepo.com">
-        <img src="assets/projects/orangedepowebsite/cover.jpg" alt="OrangeDepo Website" />
-      </a>
-      <h3 align="center">OrangeDepo Website</h3>
-      <p align="center">Responsive Web Experience</p>
-      <p align="center">
-        <a href="https://www.orangedepo.com">
-          <img src="https://img.shields.io/badge/Website-Visit-black?style=flat&logo=google-chrome&logoColor=white" />
-        </a>
-      </p>
-    </td>
-  </tr>
+<td width="33%" valign="top" align="center">
+<a href="https://apps.apple.com/il/app/nafahat-%C3%99%C2%86%C3%99%C2%81%C3%98%C2%AD%C3%98%C2%A7%C3%98%C2%AA/id1669749442">
+<img src="assets/projects/nafahat/shot-1.jpg" alt="Nafahat" width="100%" />
+</a>
+<h3>Nafahat</h3>
+<p>Perfume Store • iOS + Android</p>
+<a href="https://apps.apple.com/il/app/nafahat-%C3%99%C2%86%C3%99%C2%81%C3%98%C2%AD%C3%98%C2%A7%C3%98%C2%AA/id1669749442">
+<img src="https://img.shields.io/badge/App%20Store-Open-black?style=flat&logo=apple&logoColor=white" />
+</a>
+<a href="https://play.google.com/store/apps/details?id=com.async.perfume_store_mobile_app">
+<img src="https://img.shields.io/badge/Google%20Play-Open-black?style=flat&logo=googleplay&logoColor=white" />
+</a>
+</td>
+</tr>
 
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://apps.apple.com/il/app/%C3%98%C2%B9%C3%99%C2%82%C3%98%C2%A7%C3%98%C2%B1%C3%98%C2%A7%C3%98%C2%AA-%C3%98%C2%A7%C3%99%C2%84%C3%99%C2%83%C3%99%C2%88%C3%99%C2%8A%C3%98%C2%AA/id6450605820">
-        <img src="assets/projects/kuwaitrealestate/cover.jpg" alt="Kuwait Real Estate" />
-      </a>
-      <h3 align="center">Kuwait Real Estate</h3>
-      <p align="center">WebView App • iOS</p>
-      <p align="center">
-        <a href="https://apps.apple.com/il/app/%C3%98%C2%B9%C3%99%C2%82%C3%98%C2%A7%C3%98%C2%B1%C3%98%C2%A7%C3%98%C2%AA-%C3%98%C2%A7%C3%99%C2%84%C3%99%C2%83%C3%99%C2%88%C3%99%C2%8A%C3%98%C2%AA/id6450605820">
-          <img src="https://img.shields.io/badge/App%20Store-Open-black?style=flat&logo=apple&logoColor=white" />
-        </a>
-      </p>
-    </td>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://apps.apple.com/il/app/%C3%98%C2%B9%C3%99%C2%82%C3%98%C2%A7%C3%98%C2%B1%C3%98%C2%A7%C3%98%C2%AA-%C3%98%C2%A7%C3%99%C2%84%C3%99%C2%83%C3%99%C2%88%C3%99%C2%8A%C3%98%C2%AA/id6450605820">
+<img src="assets/projects/kuwaitrealestate/shot-1.jpg" alt="Kuwait Real Estate" width="100%" />
+</a>
+<h3>Kuwait Real Estate</h3>
+<p>WebView App • iOS</p>
+<a href="https://apps.apple.com/il/app/%C3%98%C2%B9%C3%99%C2%82%C3%98%C2%A7%C3%98%C2%B1%C3%98%C2%A7%C3%98%C2%AA-%C3%98%C2%A7%C3%99%C2%84%C3%99%C2%83%C3%99%C2%88%C3%99%C2%8A%C3%98%C2%AA/id6450605820">
+<img src="https://img.shields.io/badge/App%20Store-Open-black?style=flat&logo=apple&logoColor=white" />
+</a>
+</td>
 
-    <td width="33%" valign="top">
-      <a href="https://apps.apple.com/sa/app/%C3%99%C2%86%C3%98%C2%A7%C3%98%C2%AF%C3%99%C2%8A-%C3%98%C2%A8%C3%99%C2%8A%C3%98%C2%B4-%C3%98%C2%A7%C3%99%C2%84%C3%98%C2%B3%C3%98%C2%B9%C3%99%C2%88%C3%98%C2%AF%C3%99%C2%8A/id6444735865">
-        <img src="assets/projects/baish-fc/cover.jpg" alt="Baish FC" />
-      </a>
-      <h3 align="center">Baish FC</h3>
-      <p align="center">Sports Club App • iOS</p>
-      <p align="center">
-        <a href="https://apps.apple.com/sa/app/%C3%99%C2%86%C3%98%C2%A7%C3%98%C2%AF%C3%99%C2%8A-%C3%98%C2%A8%C3%99%C2%8A%C3%98%C2%B4-%C3%98%C2%A7%C3%99%C2%84%C3%98%C2%B3%C3%98%C2%B9%C3%99%C2%88%C3%98%C2%AF%C3%99%C2%8A/id6444735865">
-          <img src="https://img.shields.io/badge/App%20Store-Open-black?style=flat&logo=apple&logoColor=white" />
-        </a>
-      </p>
-    </td>
+<td width="33%" valign="top" align="center">
+<a href="https://apps.apple.com/sa/app/%C3%99%C2%86%C3%98%C2%A7%C3%98%C2%AF%C3%99%C2%8A-%C3%98%C2%A8%C3%99%C2%8A%C3%98%C2%B4-%C3%98%C2%A7%C3%99%C2%84%C3%98%C2%B3%C3%98%C2%B9%C3%99%C2%88%C3%98%C2%AF%C3%99%C2%8A/id6444735865">
+<img src="assets/projects/baish-fc/shot-1.jpg" alt="Baish FC" width="100%" />
+</a>
+<h3>Baish FC</h3>
+<p>Sports Club App • iOS</p>
+<a href="https://apps.apple.com/sa/app/%C3%99%C2%86%C3%98%C2%A7%C3%98%C2%AF%C3%99%C2%8A-%C3%98%C2%A8%C3%99%C2%8A%C3%98%C2%B4-%C3%98%C2%A7%C3%99%C2%84%C3%98%C2%B3%C3%98%C2%B9%C3%99%C2%88%C3%98%C2%AF%C3%99%C2%8A/id6444735865">
+<img src="https://img.shields.io/badge/App%20Store-Open-black?style=flat&logo=apple&logoColor=white" />
+</a>
+</td>
 
-    <td width="33%" valign="top">
-      <a href="https://drive.google.com/file/d/1yKJs7aKfytjNCQgnxLc-hpuXYH63MFHI/view">
-        <img src="assets/projects/avocato/cover.jpg" alt="Avocato" />
-      </a>
-      <h3 align="center">Avocato</h3>
-      <p align="center">Lawyer Booking • Demo</p>
-      <p align="center">
-        <a href="https://drive.google.com/file/d/1yKJs7aKfytjNCQgnxLc-hpuXYH63MFHI/view">
-          <img src="https://img.shields.io/badge/Demo-View-black?style=flat&logo=googledrive&logoColor=white" />
-        </a>
-      </p>
-    </td>
-  </tr>
+<td width="33%" valign="top" align="center">
+<a href="https://drive.google.com/file/d/1yKJs7aKfytjNCQgnxLc-hpuXYH63MFHI/view">
+<img src="assets/projects/avocato/shot-1.jpg" alt="Avocato" width="100%" />
+</a>
+<h3>Avocato</h3>
+<p>Lawyer Booking • Demo</p>
+<a href="https://drive.google.com/file/d/1yKJs7aKfytjNCQgnxLc-hpuXYH63MFHI/view">
+<img src="https://img.shields.io/badge/Demo-View-black?style=flat&logo=googledrive&logoColor=white" />
+</a>
+</td>
+</tr>
 
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://drive.google.com/file/d/13EdM12Cj8BSEBORXF-catt0jBx_suxYD/view">
-        <img src="assets/projects/homefooddelivery/cover.jpg" alt="Home Food Delivery" />
-      </a>
-      <h3 align="center">Home Food Delivery</h3>
-      <p align="center">Food Ordering • Demo</p>
-      <p align="center">
-        <a href="https://drive.google.com/file/d/13EdM12Cj8BSEBORXF-catt0jBx_suxYD/view">
-          <img src="https://img.shields.io/badge/Demo-View-black?style=flat&logo=googledrive&logoColor=white" />
-        </a>
-      </p>
-    </td>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://drive.google.com/file/d/13EdM12Cj8BSEBORXF-catt0jBx_suxYD/view">
+<img src="assets/projects/homefooddelivery/shot-1.jpg" alt="Home Food Delivery" width="100%" />
+</a>
+<h3>Home Food Delivery</h3>
+<p>Food Ordering • Demo</p>
+<a href="https://drive.google.com/file/d/13EdM12Cj8BSEBORXF-catt0jBx_suxYD/view">
+<img src="https://img.shields.io/badge/Demo-View-black?style=flat&logo=googledrive&logoColor=white" />
+</a>
+</td>
 
-    <td width="33%"></td>
-    <td width="33%"></td>
-  </tr>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
+
 
 <details>
   <summary><b>📸 More Screenshots</b></summary>

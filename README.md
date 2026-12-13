@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/yehya-ajour-%F0%9F%87%B5%F0%9F%87%B8-4bb15816a">
     <img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Yehya%20Ajour-blue?style=flat&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://yehyaajour-prtofolio.web.app/">
+  <a href="https://yehya-studio.pages.dev/">
     <img src="https://img.shields.io/badge/Portfolio-View%20Work-9cf?style=flat&logo=google-chrome&logoColor=white" />
   </a>
   <a href="https://mostaql.com/u/yehyaajour">
@@ -223,5 +223,5 @@ I build scalable, maintainable solutions using **Clean Architecture**, **BLoC/Cu
 - 📩 Email: **yehyamofed@gmail.com**
 - 💬 WhatsApp: **+972597032434**
 - 🔗 LinkedIn: https://www.linkedin.com/in/yehya-ajour-%F0%9F%87%B5%F0%9F%87%B8-4bb15816a
-- 🌐 Portfolio: https://yehyaajour-prtofolio.web.app/
+- 🌐 Portfolio: https://yehya-studio.pages.dev/
 - 🧑‍💻 Mostaql: https://mostaql.com/u/yehyaajour
